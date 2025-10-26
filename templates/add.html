@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% import "bootstrap/wtf.html" as wtf %}
+
+{% block title %}Add A New Cafe{% endblock %}
+
+{% block content %}
+<div class="container">
+  <div class="row">
+    <div class="col-sm-12 col-md-8">
+
+      <h1>Add a new cafe into the database</h1>
+
+
+      <!--      <form action="" method="post" novalidate>-->
+      <!--         {{ form.hidden_tag() }}-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.cafe.label(class="form-control-label") }}-->
+      <!--            {{ form.cafe(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.location.label(class="form-control-label") }}-->
+      <!--            {{ form.location(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.open_time.label(class="form-control-label") }}-->
+      <!--            {{ form.open_time(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.close_time.label(class="form-control-label") }}-->
+      <!--            {{ form.close_time(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.coffee_rating.label(class="form-control-label") }}-->
+      <!--            {{ form.coffee_rating(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.wifi_rating.label(class="form-control-label") }}-->
+      <!--            {{ form.wifi_rating(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.power_outlet_rating.label(class="form-control-label") }}-->
+      <!--            {{ form.power_outlet_rating(class="form-control") }}-->
+      <!--          </div>-->
+      <!--          <div class="form-group">-->
+      <!--            {{ form.submit(class="btn btn-outline-light") }}-->
+      <!--          </div>-->
+
+
+      <!--      </form>-->
+      <!--      pass here novalidate = true-->
+      {{ wtf.quick_form(form) }}
+
+      <p class="space-above"><a href="{{ url_for('cafes') }}">See all cafes</a></p>
+
+    </div>
+  </div>
+</div>
+
+{% endblock %}
