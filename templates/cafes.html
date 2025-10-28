@@ -1,8 +1,8 @@
-<!-- All the Information Regarding The Cafes is Taken from the Internet And from a Random Country and may subject to change -->
+<!-- All the Information Regarding The Cafes is Taken from the Internet and may subject to change -->
 
 {% extends 'base.html' %}
 
-{% block title %}Restaurants{% endblock %}
+{% block title %} Cafes {% endblock %}
 
 {% block content %}
 
@@ -29,7 +29,7 @@
             {% for cell in row %}
             {% if cell[0:5] == "https" %}
 
-            <td><a href="{{ cell }}">Maps Link</a></td>
+            <td><a href="{{ cell }}">See Location</a></td>
             {% else %}
             <td> {{ cell }}</td>
             {% endif %}
@@ -42,7 +42,7 @@
       </table>
 
 
-      <p><a href="{{ url_for('home') }}">Return to index page</a></p>
+      <p><a href="{{ url_for('home') }}"> Home page</a></p>
 
     </div>
   </div>
