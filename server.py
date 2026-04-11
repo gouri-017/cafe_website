@@ -1,14 +1,16 @@
 import csv
+import os
+from dotenv import load_dotenv
 from flask_bootstrap import Bootstrap
-
+from os import getenv
 from flask import Flask, render_template, flash, url_for,redirect
 from flask_wtf import FlaskForm
 from wtforms import StringField,PasswordField,SubmitField,BooleanField,SelectField
 from wtforms.fields.simple import URLField
-
+load_dotenv()
 from wtforms.validators import DataRequired, Length,EqualTo,Email,URL
 app=Flask(__name__)
-app.config['SECRET_KEY'] = "put you secret key here"
+app.config['SECRET_KEY'] = os.getenv('SECRET_KEY')
 Bootstrap(app)
 
 coffee_rating_list=['✘','☕☕☕☕️','☕☕☕️','☕☕️','☕']
